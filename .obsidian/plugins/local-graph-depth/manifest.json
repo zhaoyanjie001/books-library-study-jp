@@ -1,0 +1,10 @@
+{
+  "id": "local-graph-depth",
+  "name": "Local Graph Depth",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Open local graph views at a configurable default depth.",
+  "author": "Chandra Sivaraman",
+  "authorUrl": "https://github.com/cs31415",
+  "isDesktopOnly": false
+}

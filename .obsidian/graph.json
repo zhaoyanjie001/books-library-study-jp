@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "",
+  "search": "path:N1-N5語法",
   "showTags": true,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -17,6 +17,6 @@
   "repelStrength": 20,
   "linkStrength": 0.630208333333333,
   "linkDistance": 250,
-  "scale": 0.11660891579456983,
-  "close": true
+  "scale": 0.08317427835927295,
+  "close": false
 }

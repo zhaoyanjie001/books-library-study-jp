@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "af1469e32c5e3cd6",
+        "id": "95aa881b28632dbc",
         "type": "tabs",
         "children": [
           {
-            "id": "da60bf87b4715f7d",
+            "id": "21831935ac9d4e94",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "新编日语/新编日语教程第二册/01-单词/charper3.md",
+                "file": "N1-N5語法/N1-N5语法-条目索引.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "charper3"
+              "title": "N1-N5语法-条目索引"
             }
           }
         ]
@@ -110,20 +110,6 @@
             }
           },
           {
-            "id": "ba7de19c1bee44e8",
-            "type": "leaf",
-            "state": {
-              "type": "outgoing-link",
-              "state": {
-                "file": "日语语法/00-学习路线/分類/動詞普通形.md",
-                "linksCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-going-out",
-              "title": "動詞普通形 的出链列表"
-            }
-          },
-          {
             "id": "4da8059903ce5363",
             "type": "leaf",
             "state": {
@@ -158,51 +144,34 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "日语语法/01-语法/中级语法/N2 001-1～際（に）.md",
-                "followCursor": true,
-                "showSearch": true,
+                "followCursor": false,
+                "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "N2 001-1～際（に） 的大纲"
+              "title": "大纲"
             }
           },
           {
-            "id": "d1615cd9e6a1ccb2",
+            "id": "92316d7445aa36e5",
             "type": "leaf",
             "state": {
-              "type": "juggl_nodes",
-              "state": {},
-              "icon": "ag-node-list",
-              "title": "Juggl nodes"
-            }
-          },
-          {
-            "id": "ec2f92468a61fe98",
-            "type": "leaf",
-            "state": {
-              "type": "juggl_style",
-              "state": {},
-              "icon": "ag-style",
-              "title": "Juggl style"
-            }
-          },
-          {
-            "id": "ded104dabb98084b",
-            "type": "leaf",
-            "state": {
-              "type": "advanced-tables-toolbar",
-              "state": {},
-              "icon": "spreadsheet",
-              "title": "Advanced Tables"
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 450.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -214,13 +183,41 @@
       "command-palette:打开命令面板": false,
       "bases:新建数据库": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "juggl:Juggl global graph": false,
-      "templater-obsidian:Templater": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false
+      "templater-obsidian:Templater": false
     }
   },
-  "active": "da60bf87b4715f7d",
+  "active": "21831935ac9d4e94",
   "lastOpenFiles": [
+    "N1-N5語法/语法明细/205_～（よ）うにも～ない.md",
+    "N1-N5語法/N1-N5语法-条目索引.md",
+    "N1-N5語法/语法明细/204_～（よ）うが／～（よ）うと.md",
+    "N1-N5語法/语法明细/187_～（よ）うではないか／～（よ）うじゃないか.md",
+    "N1-N5語法/语法明细/184_～にしろ／～に（も）せよ／～にしても.md",
+    "N1-N5語法/语法明细/124_～とおり（に）／～どおり（に）.md",
+    "语法明细/184_～にしろ／~に（も.md",
+    "N1-N5語法/语法明细/025_~に~がある.md",
+    "语法明细/205_~（よ.md",
+    "N1-N5語法/语法明细/142_~かけだ／かけの／かける.md",
+    "N1-N5語法/语法明细/274_〜ばる.md",
+    "N1-N5語法/语法明细/275_~びる.md",
+    "N1-N5語法/语法明细/276_ろくに~できない.md",
+    "N1-N5語法/N1-N5语法-条目索引.bak.md",
+    "N1-N5語法/N1-N5语法-整理版.bak.md",
+    "N1-N5語法/N1-N5语法-整理版.md",
+    "N1-N5語法/语法明细/005_AとBとでは、どちらが～ですか.md",
+    "N1-N5語法/语法明细/001_形容詞+たり～たりする／です.md",
+    "N1-N5語法/语法明细/001 形容詞+たり～たりする／です.md",
+    "N1-N5語法/语法明细/100_を.md",
+    "N1-N5語法/语法明细/099_と.md",
+    "N1-N5語法/语法明细/098_か.md",
+    "N1-N5語法/语法明细/097_から.md",
+    "N1-N5語法/语法明细/096_でも.md",
+    "N1-N5語法/语法明细/095_は.md",
+    "N1-N5語法/语法明细/015_~のあとで.md",
+    "语法明细",
+    "N1-N5語法/语法明细",
+    "N1-N5語法/未命名.canvas",
+    "Untitled Diagram.svg",
     "新编日语/新编日语 第3册(重排本) (周平,陈小芬) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
     "新编日语/新编日语（重排本）第2册 学习参考 (周平,陈小芬) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
     "新编日语/新编日语（重排本）第3册 学习参考 (周平,陈小芬) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
@@ -229,37 +226,7 @@
     "新编日语/新编日语 第2册(重排本) (周平,陈小芬) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
     "新编日语/新编日语 第4册(重排本) (周平,陈小芬) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
     "新编日语/新编日语（重排本）第1册 学习参考 (周平,陈小芬) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
-    "新编日语/新编日语教程第二册/01-单词/charper2.md",
-    "新编日语/新编日语教程第二册/01-单词/charper1.md",
-    "新编日语/新编日语教程第二册/01-单词/charper3.md",
-    "新编日语/新编日语教程第二册/06-快速复习/charper2-8.md",
-    "新编日语/新编日语教程第二册/01-单词/charper4.md",
-    "新编日语/新编日语教程第二册/03-语法/charper4.md",
-    "新编日语/新编日语教程第二册/03-语法/charper3 copy.md",
-    "新编日语/新编日语教程第二册/03-语法/charper3.md",
-    "新编日语/新编日语教程第二册/03-语法/charper2 copy.md",
-    "新编日语/新编日语教程第二册/03-语法/charper2.md",
-    "新编日语/新编日语教程第二册/03-语法/charper1 copy.md",
-    "新编日语/新编日语教程第二册/03-语法/charper1.md",
-    "新编日语/新编日语教程第二册/02-背诵课文/charper4.md",
-    "新编日语/新编日语教程第二册/02-背诵课文/charper3.md",
-    "新编日语/新编日语教程第二册/02-背诵课文/charper2.md",
-    "新编日语/新编日语教程第二册/02-背诵课文/charper1 copy 3.md",
-    "新编日语/新编日语教程第二册/02-背诵课文/charper1 copy 2.md",
-    "新编日语/新编日语教程第二册/02-背诵课文/charper1 copy.md",
-    "新编日语/新编日语教程第二册/02-背诵课文/charper1.md",
-    "新编日语/新编日语教程第二册/02-背诵课文/charper2-5.md",
-    "新编日语/新编日语教程第二册/03-语法/charper2-5.md",
-    "新编日语/新编日语教程第二册/06-快速复习/charper2-复习.md",
-    "新编日语/新编日语教程第三册/charper10.md",
-    "新编日语/新编日语教程第二册/06-快速复习/# 1.md",
-    "04-语法/C2-006/语法.md",
-    "新编日语/新编日语教程第二册/03-语法",
-    "新编日语/新编日语教程第二册/02-背诵课文",
-    "新编日语/新编日语教程第二册/01-单词",
-    "Untitled Diagram.svg",
     "未命名 1.canvas",
-    "未命名.canvas",
     "日语语法/01-语法/02-中级语法-完全掌握-IMGS/02-141.png",
     "日语语法/01-语法/02-中级语法-完全掌握-IMGS/02-131.png",
     "日语语法/01-语法/02-中级语法-完全掌握-IMGS/02-111.png",
