@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "path:N1-N5語法",
+  "search": "path:语法清洗/单词/after/",
   "showTags": true,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -17,6 +17,6 @@
   "repelStrength": 20,
   "linkStrength": 0.630208333333333,
   "linkDistance": 250,
-  "scale": 0.08317427835927295,
+  "scale": 0.015355906606692752,
   "close": false
 }

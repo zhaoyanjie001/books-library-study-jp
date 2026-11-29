@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "3f02106da2ddc35d",
+        "id": "1189a8634c1fa983",
         "type": "tabs",
         "children": [
           {
-            "id": "ed387a25c055bc70",
+            "id": "31e4cfec1357fc13",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "语法清洗/语法/after/语法目录.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "语法目录"
             }
           }
         ]
@@ -182,8 +186,24 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "2b2aaf32f846701a",
+  "active": "31e4cfec1357fc13",
   "lastOpenFiles": [
+    "语法清洗/语法/after/语法明细.md",
+    "语法清洗/语法/after/语法目录.md",
+    "语法清洗/语法/日语N1语法整理.md",
+    "语法清洗/语法/after/draft-n3-more.md",
+    "语法清洗/语法/after/draft-n3.md",
+    "语法清洗/语法/after/draft-n2-more.md",
+    "语法清洗/语法/after/draft-n2.md",
+    "语法清洗/语法/after/draft-n1.md",
+    "语法清洗/语法/after/draft-comprehensive.md",
+    "语法清洗/语法/_blue_titles.txt",
+    "语法清洗/语法/_inspect_n3blue.txt",
+    "语法清洗/语法/_inspect_n3review.txt",
+    "语法清洗/语法/N2词汇-新日语能力考试考前对策.md",
+    "语法清洗/语法/after",
+    "2026-11-29.md",
+    "未命名.canvas",
     "语法清洗/单词/after/单词目录.md",
     "语法清洗/单词/after/单词详情.md",
     "语法清洗/单词/after/item/00002_相容れない.md",
@@ -199,27 +219,12 @@
     "语法清洗/单词/after/item/09921_悪者.md",
     "语法清洗/单词/after/item/09920_悪口.md",
     "语法清洗/单词/after/item/09919_悪い.md",
-    "语法清洗/单词/after/item/09918_割る.md",
-    "语法清洗/单词/after/item/09917_前る.md",
-    "语法清洗/单词/after/item/09916_割り振る.md",
-    "语法清洗/单词/after/item/09915_割り引く.md",
-    "语法清洗/单词/after/item/09914_割りに.md",
-    "语法清洗/单词/after/item/09913_割に.md",
-    "语法清洗/单词/after/item/09912_わりに.md",
-    "语法清洗/单词/after/item/09911_割り算.md",
-    "语法清洗/单词/after/item/09910_割り込む.md",
-    "语法清洗/单词/after/item/09909_借り勘.md",
-    "语法清洗/单词/after/item/09908_割り当てる.md",
     "语法清洗/单词/after/item",
     "语法清洗/单词/after",
     "语法清洗/语法",
     "语法清洗/单词",
     "语法清洗/超值白金版·红宝书大全集-新日本语能力考试N1-N5文字词汇详解.pdf",
     "语法清洗/after",
-    "语法清洗/日语常用形容动词(ナ形).pdf",
-    "语法清洗/日语常用形容词(イ形).pdf",
-    "语法清洗/日语常用会话1000句.pdf",
-    "语法清洗/日语N2重要词汇表.pdf",
     "N1-N5語法/未命名.canvas",
     "Untitled Diagram.svg",
     "未命名 1.canvas",
